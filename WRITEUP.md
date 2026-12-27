@@ -1,5 +1,7 @@
 # Mini Clinical Data Platform — Write-Up
 
+**Demo video:** https://drive.google.com/file/d/1-edxxSaJyZgHV5HUnSzNhh2L9t3A32iY/view?usp=sharing
+
 ## Overview and result
 I built a DuckDB pipeline that ingests the four raw CSVs (~1.89M rows, ~340 MB) into a single pseudonymised store (`out/clinical.duckdb`), logs every removed row in `out/rejects.csv` (`file, row_no, reason`), and writes a run summary to `out/report.txt`. One command runs the whole thing on any folder with the same layout:
 

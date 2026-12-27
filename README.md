@@ -1,5 +1,7 @@
 # Mini Clinical Data Platform
 
+**Demo video:** https://drive.google.com/file/d/1-edxxSaJyZgHV5HUnSzNhh2L9t3A32iY/view?usp=sharing
+
 Setup and run:
 
 ```bash
